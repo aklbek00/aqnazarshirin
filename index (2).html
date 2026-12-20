@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#12111b">
+<title>aqnazar.and.shirin 💗</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#111019;--panel:#1c1928;--pink:#f29acb;--pink2:#d879b4;--lav:#b5a1ed;--text:#f8f2fb;--muted:#c5b9cc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 10% 0%,#42243f 0,transparent 35%),radial-gradient(ellipse at 90% 25%,#29234a 0,transparent 34%),var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit}
+header{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:65px 20px 45px;position:relative;isolation:isolate}
+header:before{content:"";position:absolute;width:min(650px,90vw);height:min(650px,90vw);border-radius:50%;background:radial-gradient(circle,#b85d9a25,transparent 68%);z-index:-1;animation:pulse 5s infinite alternate}
+@keyframes pulse{to{transform:scale(1.15);opacity:.65}}
+.topline{border:1px solid #a86b9b88;background:#ffffff09;padding:9px 16px;border-radius:40px;color:#f4b8dc;letter-spacing:3px;font-size:11px;font-weight:800}
+h1{font-size:clamp(38px,9vw,86px);line-height:1.03;letter-spacing:-4px;margin:25px 0 15px}
+h1 span{color:var(--pink)}
+.subtitle{color:var(--muted);font-size:clamp(14px,3vw,18px)}
+.hero-stickers{display:flex;gap:16px;font-size:clamp(25px,5vw,42px);margin:28px 0}
+.hero-stickers span{animation:float 3s ease-in-out infinite}
+.hero-stickers span:nth-child(even){animation-delay:.7s}
+@keyframes float{50%{transform:translateY(-12px) rotate(8deg)}}
+.btn{display:inline-block;border:0;text-decoration:none;background:linear-gradient(110deg,var(--pink),var(--lav));color:#241729;font-weight:800;padding:14px 23px;border-radius:40px;cursor:pointer;box-shadow:0 8px 25px #d879b433;transition:.2s}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:12px;background:#111019d9;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+nav a{text-decoration:none;font-size:12px;color:#e9d9ec;padding:8px 12px;border-radius:30px}
+nav a:hover{background:#ffffff12;color:var(--pink)}
+main{max-width:950px;margin:auto;padding:20px 17px 70px}
+section{scroll-margin-top:80px}
+.card{background:linear-gradient(145deg,#241e30ee,#191824f5);border:1px solid #ffffff16;border-radius:25px;padding:clamp(20px,4vw,32px);margin:20px 0;box-shadow:0 15px 45px #0003;position:relative;overflow:hidden}
+.card:after{content:"✦";position:absolute;right:22px;top:13px;color:#f29acb66;font-size:25px}
+h2{font-size:clamp(22px,4vw,30px);margin:0 0 14px;color:var(--pink)}
+p{line-height:1.8;color:#e1d8e8}
+.bigquote{text-align:center;color:#f3b6dc;font-size:clamp(19px,4vw,27px);font-weight:800;line-height:1.5;padding:18px 5px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.mini{background:#ffffff08;border:1px solid #ffffff12;border-radius:18px;padding:18px}
+.mini b{color:#e9c5f0}
+.stickers{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:10px 0}
+.sticker{font-size:32px;background:#30263a;border:1px solid #75516e77;border-radius:17px;padding:13px;box-shadow:0 7px 20px #0003;transition:.2s;cursor:default}
+.sticker:hover{transform:rotate(-7deg) scale(1.13)}
+.food{font-size:clamp(25px,5vw,38px);text-align:center;line-height:2.1;letter-spacing:5px}
+.musicbox{background:#12111b;border:1px solid #59405c;border-radius:20px;padding:16px}
+iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#08070d}
+.note{font-size:12px;color:#a99bb0}
+.secret{text-align:center}
+#secretText{display:none;background:#34253b;border:1px dashed #d98cbd;border-radius:18px;padding:20px;margin-top:18px;color:#ffd4ed;font-weight:800;line-height:1.8}
+footer{text-align:center;padding:30px 15px;color:#aa9bb1;font-size:13px}
+#hearts{position:fixed;inset:0;pointer-events:none;z-index:20;overflow:hidden}
+.heart{position:absolute;bottom:-35px;animation:rise 4s linear forwards;opacity:.85}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:620px){.two{grid-template-columns:1fr}header{min-height:78vh}h1{letter-spacing:-2px}.card{border-radius:20px}}
+</style>
+</head>
+<body>
+<div id="hearts"></div>
+<header id="home">
+  <div class="topline">✦ BEST FRIENDS CLUB ✦</div>
+  <h1>aqnazar<span>.</span>and<span>.</span>shirin</h1>
+  <div class="subtitle">две легенды · одна дружба · бесконечно много приколов</div>
+  <div class="hero-stickers"><span>🦋</span><span>💗</span><span>🧸</span><span>🖤</span><span>✨</span></div>
+  <a class="btn" href="#friendship">Зайти в наш мир ↓</a>
+</header>
+
+<nav>
+  <a href="#friendship">Дружба</a><a href="#shirin">Ширин 🍟</a><a href="#stickers">Стикеры</a><a href="#music">Музыка</a><a href="#secret">Секрет 🤫</a>
+</nav>
+
+<main>
+<section class="card" id="friendship">
+  <h2>💌 Наша дружба</h2>
+  <p>Добро пожаловать в маленький уголок Акназара и Ширин! Тут собраны наш вайб, приколы, смешные моменты и всё то, что делает нашу дружбу особенной.</p>
+  <div class="bigquote">«Не идеальные. Зато настоящие. И всегда на своей волне.»</div>
+  <div class="two">
+    <div class="mini"><b>👑 Акназар</b><p>Часть легендарного дуэта.</p></div>
+    <div class="mini"><b>🎀 Ширин</b><p>Вторая часть легендарного дуэта и главный эксперт по перекусам.</p></div>
+  </div>
+</section>
+
+<section class="card" id="shirin">
+  <h2>🍔 Отдел питания Ширин</h2>
+  <p>Если Ширин долго не отвечает, возможно, у неё важная встреча. С едой. Просьба не беспокоить во время перекуса 😭</p>
+  <div class="food">🍕 🍟 🍔 🌮 🍜 🧋 🍩 🍓 🍫 🍰 🍿</div>
+  <div class="bigquote">«Сначала покушаем. Потом покушаем ещё раз.»</div>
+  <p style="text-align:center">Официальный девиз: вкусненькое всегда найдёт дорогу к Ширин 💗</p>
+</section>
+
+<section class="card" id="stickers">
+  <h2>🎭 Наш стикер-пак</h2>
+  <p>Реакции на все жизненные ситуации. Объяснять ничего не нужно.</p>
+  <div class="stickers">
+    <span class="sticker">🖕</span><span class="sticker">😭</span><span class="sticker">💀</span><span class="sticker">🤡</span>
+    <span class="sticker">🗿</span><span class="sticker">😎</span><span class="sticker">🫡</span><span class="sticker">🧃</span>
+    <span class="sticker">🐸</span><span class="sticker">👾</span><span class="sticker">⚡</span><span class="sticker">🫶</span>
+    <span class="sticker">🎀</span><span class="sticker">🦋</span><span class="sticker">💗</span><span class="sticker">🍓</span>
+    <span class="sticker">🙄</span><span class="sticker">🤨</span><span class="sticker">🫠</span><span class="sticker">👑</span>
+  </div>
+</section>
+
+<section class="card" id="music">
+  <h2>🎧 Наша музыка</h2>
+  <p><b>KhaliF — «Мальвина»</b></p>
+  <div class="musicbox">
+    <iframe src="https://www.youtube-nocookie.com/embed/UBR-F0Clo2A" title="KhaliF — Мальвина" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p class="note">Нажми ▶ на плеере, чтобы включить песню. Автоматически музыка не запускается — браузеры обычно блокируют автозапуск со звуком.</p>
+  </div>
+</section>
+
+<section class="card secret" id="secret">
+  <h2>🔐 Секретный раздел</h2>
+  <p>Только для своих. Нажми на кнопку и узнай важное сообщение.</p>
+  <button class="btn" onclick="revealSecret()">Открыть секрет 🤫</button>
+  <div id="secretText">АКНАЗАР + ШИРИН = ЛЕГЕНДАРНЫЙ ДУЭТ 💗<br>Ширин, не забудь покушать 🍟<br>Дружба на максималках ✨</div>
+</section>
+</main>
+
+<footer>
+  made with 💗 for aqnazar.and.shirin<br>
+  <span class="note">без фотографий · только стикеры, приколы и воспоминания</span>
+</footer>
+
+<script>
+function revealSecret(){
+  document.getElementById('secretText').style.display='block';
+  for(let i=0;i<18;i++){
+    const h=document.createElement('span');
+    h.className='heart';
+    h.textContent=['💗','✨','💜','🦋'][Math.floor(Math.random()*4)];
+    h.style.left=Math.random()*100+'%';
+    h.style.fontSize=(16+Math.random()*20)+'px';
+    h.style.animationDuration=(3+Math.random()*2)+'s';
+    document.getElementById('hearts').appendChild(h);
+    setTimeout(()=>h.remove(),5200);
+  }
+}
+</script>
+</body>
+</html>
